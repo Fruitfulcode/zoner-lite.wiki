@@ -3,3 +3,8 @@
    3. Select the posts or pages you want to show on the slider
 
 ![Slider](https://github.com/Fruitfulcode/zoner-lite/blob/documentation/to-slider_display.png)
+
+  
+To add an image slider to open the post or page and download the featured image:
+
+![Featured image](https://github.com/Fruitfulcode/zoner-lite/blob/documentation/Featured_image.png)
