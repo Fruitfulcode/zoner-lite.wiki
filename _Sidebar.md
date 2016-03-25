@@ -7,6 +7,6 @@
 <li><a href="/Fruitfulcode/zoner-lite/wiki/Pages">Pages</a></li>
 <li><a href="/Fruitfulcode/zoner-lite/wiki/Setting-up-menus">Setting up menus</a></li>
 <li><a href="/Fruitfulcode/zoner-lite/wiki/Theme-Options">Theme Options</a></li>
-<li><a href="/Fruitfulcode/zoner-lite/wiki/Theme-Options:-Adding-your-Logo">Theme Options: Adding your Logo</a></li>
-<li><a href="/Fruitfulcode/zoner-lite/wiki/Theme-Options:-Blog-options">Theme Options: Blog options</a></li>
+<li><a href="/Fruitfulcode/zoner-lite/wiki/Theme-Options:-Adding-your-Logo">Adding your Logo</a></li>
+<li><a href="/Fruitfulcode/zoner-lite/wiki/Theme-Options:-Blog-options">Blog options</a></li>
 </ul>
