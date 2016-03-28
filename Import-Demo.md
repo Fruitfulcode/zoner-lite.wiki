@@ -1,7 +1,3 @@
-Before uploading the demo you need to know that WordPress creates a sample page and a sample post when it is installed. You can delete them. Please take a look at **Appearance > Widgets**. WordPress also sets some default widgets in the widget area. Delete them also if you want.
-
-###Demo Content###
-
 If you would like to get demo content pages as on the <a href="http://themes.fruitfulcode.com/zoner-lite">demo website</a>, please follow the instructions:
 
    1. Download the <a href="http://themes.fruitfulcode.com/zoner-lite/dummy_data.xml.zip">demo content file.</a>
