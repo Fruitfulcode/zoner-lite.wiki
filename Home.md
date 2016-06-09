@@ -9,7 +9,7 @@
 Thank you for using Zoner Lite theme. If you have any questions that are beyond the scope of this help file, please feel free to email us. Thanks!
 
 #### Check out our tutorial on how to set up Zoner lite theme:<br>
-<a href="https://www.youtube.com/watch?v=GZfH4BR1YCs" target="_blank"><img src="https://github.com/Fruitfulcode/zoner-lite/blob/documentation/setting-up-theme.jpg"></a>
+<a href="https://www.youtube.com/watch?v=GZfH4BR1YCs" target="_blank"><img width="100%" src="https://github.com/Fruitfulcode/zoner-lite/blob/documentation/setting-up-theme.jpg"></a>
 
 ###Installing Theme###
 
