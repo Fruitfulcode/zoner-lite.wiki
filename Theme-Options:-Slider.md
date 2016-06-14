@@ -1,4 +1,4 @@
-
+###Check out our tutorial on how to use slider
 <a href="https://www.youtube.com/watch?v=d3y4_HUGNSI" target="_blank"><img width="100%" src="https://github.com/Fruitfulcode/zoner-lite/blob/documentation/how_to_use_slider.jpg"></a>
 
    1. Appearance > Zoner options > Slider
