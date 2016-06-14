@@ -1,5 +1,5 @@
-#### Check out our tutorial on how to set up Zoner Lite theme:<br>
-<a href="https://www.youtube.com/watch?v=d3y4_HUGNSI" target="_blank"></a>
+
+<a href="https://www.youtube.com/watch?v=d3y4_HUGNSI" target="_blank"><img width="100%" src="https://github.com/Fruitfulcode/zoner-lite/blob/documentation/setting-up-theme.jpg"></a>
 
    1. Appearance > Zoner options > Slider
    2. Turn the slider ON
