@@ -1,3 +1,6 @@
+#### Check out our tutorial on how to set up Zoner Lite theme:<br>
+<a href="https://www.youtube.com/watch?v=d3y4_HUGNSI" target="_blank"></a>
+
    1. Appearance > Zoner options > Slider
    2. Turn the slider ON
    3. Select the posts or pages you want to show on the slider
