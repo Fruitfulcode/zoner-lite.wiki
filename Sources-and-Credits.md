@@ -1,5 +1,4 @@
 <ul>
-
             <li>Web design - <a href="http://themestarz.net/">http://themestarz.net/</a></li>
 	    <li>Bootstrap Framework – <a href="http://getbootstrap.com/">http://getbootstrap.com</a></li>
 	    <li>Redux Framework - <a href="https://reduxframework.com/">https://reduxframework.com</a></li>
@@ -19,7 +18,6 @@
             <li>Modernizr - <a href="https://modernizr.com/" target="_blank">https://modernizr.com</a></li>
             <li>Google fonts - <a href="https://fonts.google.com/">https://fonts.google.com/</a></li>
             <li>Elegant font - <a href="http://www.elegantthemes.com/blog/resources/elegant-icon-font">http://www.elegantthemes.com/blog/resources/elegant-icon-font</a></li>
-
 </ul>
 
 ####_Fruitful Code - Web development company_####
