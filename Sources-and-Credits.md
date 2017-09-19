@@ -20,4 +20,4 @@
             <li>Elegant font - <a href="http://www.elegantthemes.com/blog/resources/elegant-icon-font">http://www.elegantthemes.com/blog/resources/elegant-icon-font</a></li>
 </ul>
 
-####_Fruitful Code - Web development company_####
+### ___Fruitful Code - Web development company___ ###
